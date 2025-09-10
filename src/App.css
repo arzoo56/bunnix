@@ -1,0 +1,212 @@
+/* General */
+body, html, #root, .App {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+}
+
+/* Fix zoom issue */
+html {
+  zoom: 100%; /* forces correct zoom */
+}
+
+/* Glassmorphism Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 12px 20px; /* reduce side padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+  box-sizing: border-box; /* include padding in width */
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+}
+
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px;
+  font-weight: 500;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-links a:hover {
+  text-decoration: underline;
+}
+
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* spacing between buttons */
+  flex-shrink: 0; /* prevent shrinking on smaller screens */
+}
+
+
+.navbar-auth button {
+  margin-left: 10px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.navbar-auth button:hover {
+  opacity: 0.8;
+}
+
+.account-icon {
+  font-size: 20px;
+  padding: 6px 8px; /* smaller padding */
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Hero Section */
+.hero {
+  margin-top: 100px;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Modal Styling */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  max-width: 90%;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content input {
+  width: 90%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal-content button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.modal-content button:hover {
+  background: #357abd;
+}
+
+.modal-content .close {
+  background: #ccc;
+  color: black;
+  margin-left: 10px;
+}
+
+
+.bunnix-img {
+  width: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.why-choose, .how-it-works {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  margin-top: 30px;
+  padding: 40px;
+}
+
+ul, ol {
+  text-align: left;
+  max-width: 500px;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .navbar-links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .navbar-auth {
+    margin-top: 10px;
+  }
+}
+
+
+/* Footer */
+.footer {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  margin-top: 50px;
+  border-radius: 20px 20px 0 0;
+}
+
+
+
+.close {
+  margin-top: 15px;
+  background: crimson !important;
+  color: white !important;
+}
